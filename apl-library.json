@@ -1,20 +1,20 @@
 {
-  "name": "ovos_number_parser",
-  "package": "ovos-number-parser",
-  "version": "1.0.0",
-  "title": "مكتبة ovos_number_parser — مكتبة ovos_number_parser للغة APL للغة APL",
-  "description": "مكتبة ovos_number_parser للغة APL. كلمات عربية للغة APL تلف حزمة ovos_number_parser.",
-  "entry": "ovos_number_parser_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ovos-number-parser"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ovos_number_parser"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ovos_number_parser"
+ "name": "ovos_number_parser",
+ "package": "ovos-number-parser",
+ "version": "1.0.0",
+ "title": "مكتبة ovos_number_parser للغة APL",
+ "description": "مكتبة ovos_number_parser للغة APL. كلمات عربية للغة APL تلف حزمة ovos_number_parser.",
+ "entry": "ovos_number_parser_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ovos-number-parser"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ovos_number_parser"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ovos_number_parser"
 }

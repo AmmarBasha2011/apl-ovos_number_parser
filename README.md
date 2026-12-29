@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة ovos_number_parser للغة APL
 
 مكتبة ovos_number_parser للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ovos_number_parser`.
